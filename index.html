@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Booking Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚌 Bus Booking Management System</h1>
+        
+        <!-- Available Buses Table -->
+        <div class="section">
+            <h2>Available Buses</h2>
+            <table id="busTable">
+                <thead>
+                    <tr>
+                        <th>Bus ID</th>
+                        <th>Route</th>
+                        <th>Departure</th>
+                        <th>Available Seats</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody id="busRouteBody"></tbody>
+            </table>
+        </div>
+
+        <!-- Booking Interface Box -->
+        <div class="section booking-form">
+            <h2>Book a Ticket</h2>
+            <div class="input-group">
+                <label for="passengerName">Passenger Full Name:</label>
+                <input type="text" id="passengerName" placeholder="Enter passenger name" required>
+            </div>
+            <div class="input-group">
+                <label for="busSelect">Select Bus Route:</label>
+                <select id="busSelect"></select>
+            </div>
+            <button id="bookBtn" onclick="bookTicket()">Confirm Booking</button>
+        </div>
+
+        <!-- Pop-up Printed Ticket Display Area -->
+        <div id="ticketContainer" class="ticket-box hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
